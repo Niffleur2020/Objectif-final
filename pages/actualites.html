@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Les actualités - Farfadet Club</title>
+    <meta name="description" content="Découvre les maisons, les sorts et les personnages de l'univers Harry Potter.">
+
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+</head>
+
+<body data-page="actualites">
+
+    <a href="#contenu" class="lien-accessibilite">Passer au contenu</a>
+
+    <header class="entete">
+
+        <a href="../index.html" class="logo">
+            <img src="../image/logo.jpg" alt="Farfadet Club">
+            <span>Farfadet Club</span>
+        </a>
+
+        <div class="commandes">
+
+            <button id="theme" type="button" aria-pressed="false">
+                ☀️ Thème clair
+            </button>
+
+            <button id="sorcier" type="button"
+                aria-controls="menu" aria-expanded="false">
+                ☰ Menu
+            </button>
+
+        </div>
+
+        <nav id="menu" class="menu" aria-label="Navigation principale">
+            <a href="../index.html" data-page="accueil">Accueil</a>
+            <a href="./actualites.html" data-page="actualites">Actualités</a>
+            <a href="./quiz.html" data-page="quiz">Quiz</a>
+        </nav>
+
+    </header>
+
+    <main id="contenu">
+
+        <section class="banniere">
+
+            <h1>Voici les actualités</h1>
+
+            <p>
+                Bienvenue dans l'univers magique de Harry Potter !
+            </p>
+
+        </section>
+
+
+        <!-- NAVIGATION DES CATEGORIES -->
+
+        <nav class="navigation-categories" aria-label="Catégories des actualités">
+
+            <a href="#maisons">Les maisons</a>
+            <a href="#sorts">Les sorts</a>
+            <a href="#personnages">Les personnages</a>
+            <a href="#faq">FAQ</a>
+
+        </nav>
+
+
+        <!-- LES MAISONS -->
+
+        <section id="maisons" class="decouverte">
+
+            <h2>Les quatre maisons de Poudlard</h2>
+
+            <div class="cartes">
+
+                <article class="carte">
+
+                    <h3>Gryffondor</h3>
+
+                    <img src="../images/gryffondor.jpg"
+                         alt="Emblème de la maison Gryffondor"
+                         loading="lazy">
+
+                    <p>
+                        La maison du courage, de la détermination
+                        et de la bravoure.
+                    </p>
+
+                </article>
+
+                <article class="carte">
+
+                    <h3>Serpentard</h3>
+
+                    <p>
+                        La maison de l'ambition, de la ruse
+                        et de la détermination.
+                    </p>
+
+                </article>
+
+                <article class="carte">
+
+                    <h3>Serdaigle</h3>
+
+                    <p>
+                        La maison de l'intelligence,
+                        de la créativité et de la sagesse.
+                    </p>
+
+                </article>
+
+                <article class="carte">
+
+                    <h3>Poufsouffle</h3>
+
+                    <p>
+                        La maison de la loyauté, de la patience
+                        et de la gentillesse.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- LES SORTS -->
+
+        <section id="sorts" class="decouverte">
+
+            <h2>Les sorts et enchantements</h2>
+
+            <p>
+                Découvre quelques-uns des sorts les plus connus
+                du monde magique.
+            </p>
+
+            <div class="cartes">
+
+                <article class="carte">
+                    <h3>Wingardium Leviosa</h3>
+                    <p>Permet de faire léviter des objets.</p>
+                </article>
+
+                <article class="carte">
+                    <h3>Expecto Patronum</h3>
+                    <p>
+                        Permet de faire apparaître un Patronus
+                        pour repousser les Détraqueurs.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>Lumos</h3>
+                    <p>
+                        Permet de produire de la lumière
+                        au bout de sa baguette.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>Expelliarmus</h3>
+                    <p>Permet de désarmer un adversaire.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- LES PERSONNAGES -->
+
+        <section id="personnages" class="decouverte">
+
+            <h2>Les personnages emblématiques</h2>
+
+            <div class="cartes">
+
+                <article class="carte">
+                    <h3>Harry Potter</h3>
+                    <p>
+                        Le célèbre sorcier connu comme le survivant.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>Hermione Granger</h3>
+                    <p>
+                        Une sorcière brillante, reconnue
+                        pour son intelligence.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>Ron Weasley</h3>
+                    <p>
+                        Le meilleur ami de Harry,
+                        issu de la famille Weasley.
+                    </p>
+                </article>
+
+                <article class="carte">
+                    <h3>Albus Dumbledore</h3>
+                    <p>
+                        Le directeur de Poudlard et l'un
+                        des plus grands sorciers.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- FAQ -->
+
+        <section id="faq" class="decouverte">
+
+            <h2>Questions fréquentes</h2>
+
+            <details>
+                <summary>
+                    Combien y a-t-il de maisons à Poudlard ?
+                </summary>
+
+                <p>
+                    Il existe quatre maisons : Gryffondor,
+                    Serpentard, Serdaigle et Poufsouffle.
+                </p>
+            </details>
+
+            <details>
+                <summary>
+                    Qui est le directeur de Poudlard ?
+                </summary>
+
+                <p>
+                    Albus Dumbledore est l'un des directeurs
+                    les plus connus de Poudlard.
+                </p>
+            </details>
+
+            <details>
+                <summary>
+                    Quel est le sort qui permet de faire de la lumière ?
+                </summary>
+
+                <p>
+                    Le sort Lumos permet d'allumer la lumière
+                    au bout de sa baguette.
+                </p>
+            </details>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="pied-page">
+
+        <div class="footer-contenu">
+
+            <div class="footer-presentation">
+
+                <h2>Farfadet Club</h2>
+
+                <p>
+                    Un site de fan consacré à l'univers magique
+                    de Harry Potter. Découvre les personnages,
+                    les maisons et teste tes connaissances !
+                </p>
+
+            </div>
+
+            <div class="footer-reseaux">
+
+                <h3>Me retrouver</h3>
+
+                <a href="https://github.com/Niffleur2020"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <span>LinkedIn : à ajouter</span>
+                <span>Instagram : à ajouter</span>
+
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Farfadet Club - Site de fan non officiel.
+        </p>
+
+    </footer>
+
+</body>
+</html>

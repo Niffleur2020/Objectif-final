@@ -1,0 +1,17 @@
+/*  Décoration facultative. */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+header a {
+  color: white;
+  text-decoration: none;
+}
+.logo {
+  color: #DDF849;
+  font-size: 24px;
+  font-weight: bold;
+}
+main {
+  padding: 20px;
+}

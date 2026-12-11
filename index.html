@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Farfadet Club - Site de fan Harry Potter</title>
+    <meta name="description" content="Entre dans l'univers magique de Harry Potter avec Farfadet Club : actualités, maisons de Poudlard et quiz magique.">
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body data-page="accueil">
+
+    <a href="#contenu" class="lien-accessibilite">Passer au contenu</a>
+
+    <header class="entete">
+
+        <a href="./index.html" class="logo">
+            <img src="./image/logo.jpg" alt="Farfadet Club">
+            <span>Farfadet Club</span>
+        </a>
+
+        <div class="commandes">
+            <button id="theme" type="button" aria-pressed="false">
+                ☀️ Thème clair
+            </button>
+
+            <button id="sorcier" type="button"
+                aria-controls="menu" aria-expanded="false">
+                ☰ Menu
+            </button>
+        </div>
+
+        <nav id="menu" class="menu" aria-label="Navigation principale">
+            <a href="./index.html" data-page="accueil">Accueil</a>
+            <a href="./pages/actualites.html" data-page="actualites">Actualités</a>
+            <a href="./pages/quiz.html" data-page="quiz">Quiz</a>
+        </nav>
+
+    </header>
+
+    <main id="contenu">
+
+        <section class="banniere">
+
+            <h1>Bienvenue jeune Sorcier</h1>
+
+            <p>
+                Entre dans l'univers magique de Harry Potter.
+            </p>
+
+            <a href="./pages/actualites.html" class="bouton">
+                Découvrir l'univers
+            </a>
+
+        </section>
+
+        <section class="decouverte">
+
+            <h2>Explore le monde magique</h2>
+
+            <div class="cartes">
+
+                <article class="carte">
+                    <h3>Actualités</h3>
+
+                    <p>
+                        Découvre les nouveautés du monde des sorciers.
+                    </p>
+
+                    <a href="./pages/actualites.html">
+                        Découvrir
+                    </a>
+                </article>
+
+                <article class="carte">
+                    <h3>Les maisons</h3>
+
+                    <p>
+                        Découvre les quatre maisons de Poudlard.
+                    </p>
+
+                    <a href="./pages/actualites.html#maisons">
+                        Découvrir
+                    </a>
+                </article>
+
+                <article class="carte">
+                    <h3>Quiz magique</h3>
+
+                    <p>
+                        Teste tes connaissances sur Harry Potter.
+                    </p>
+
+                    <a href="./pages/quiz.html">
+                        Jouer
+                    </a>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="pied-page">
+
+        <div class="footer-contenu">
+
+            <div class="footer-presentation">
+                <h2>Farfadet Club</h2>
+
+                <p>
+                    Un site de fan consacré à l'univers magique
+                    de Harry Potter. Découvre les personnages,
+                    les maisons et teste tes connaissances !
+                </p>
+            </div>
+
+            <div class="footer-reseaux">
+                <h3>Me retrouver</h3>
+
+                <a href="https://github.com/Niffleur2020"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <span>LinkedIn : à ajouter</span>
+                <span>Instagram : à ajouter</span>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Farfadet Club - Site de fan non officiel.
+        </p>
+
+    </footer>
+
+    <video class="fond-video" autoplay muted loop playsinline
+           aria-hidden="true" tabindex="-1">
+        <source src="./video/fond-poudlard.mp4" type="video/mp4">
+    </video>
+
+    <div class="voile-video" aria-hidden="true"></div>
+
+</body>
+</html>

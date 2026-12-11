@@ -1,0 +1,1 @@
+Ouvrir index.html avec une connexion Internet (CDN Swiper). Tester les flèches et le tactile. Modifier effect en cube, cards ou coverflow, puis recharger. Démos : https://swiperjs.com/demos

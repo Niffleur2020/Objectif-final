@@ -1,0 +1,22 @@
+/* Révélateur de sémantique : ne pas modifier, juste le relier dans le head */
+header, nav, main, article, section, aside, footer, div {
+  display: block; position: relative;
+  margin: 14px 6px; padding: 26px 10px 8px;
+  outline: 3px dashed #4B00EB; outline-offset: 2px;
+}
+header::before, nav::before, main::before, article::before,
+section::before, aside::before, footer::before, div::before {
+  position: absolute; top: 4px; left: 6px;
+  font: bold 12px Consolas, monospace;
+  padding: 1px 8px; border-radius: 8px;
+  background: #4B00EB; color: #fff;
+}
+header::before  { content: "header"; }
+nav::before     { content: "nav"; }
+main::before    { content: "main"; }
+article::before { content: "article"; background: #DDF849; color: #111; }
+section::before { content: "section"; background: #DDF849; color: #111; }
+aside::before   { content: "aside"; background: #DDF849; color: #111; }
+footer::before  { content: "footer"; }
+div { outline: 3px solid #C0392B; }
+div::before { content: "div ?! sans aucun sens"; background: #C0392B; }

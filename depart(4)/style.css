@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f7f7f7; color: #111; }
+main { max-width: 1000px; margin: auto; padding: 32px 20px; }
+.carte { background: white; padding: 24px; border-radius: 12px; }
+.carte a { background: #4b00eb; color: white; padding: 12px; border-radius: 6px; text-decoration: none; text-align: center; }
+
+/* TODO : Flexbox, alignement des liens, responsive et bonus */

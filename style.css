@@ -1,0 +1,611 @@
+
+/* ============================= */
+/* VARIABLES ET COULEURS */
+/* ============================= */
+
+:root {
+    --fond: #24152F;
+    --fond-header: #17121D;
+    --violet: #59366F;
+    --or: #C5A253;
+    --beige: #E8D5B5;
+    --carte: rgba(56, 35, 68, 0.9);
+    --bordure: rgba(197, 162, 83, 0.5);
+}
+
+
+/* ============================= */
+/* BASE DU SITE */
+/* ============================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--fond);
+    color: var(--or);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+a {
+    color: var(--beige);
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* ============================= */
+/* ACCESSIBILITE */
+/* ============================= */
+
+.lien-accessibilite {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    padding: 10px;
+    background: var(--or);
+    color: var(--fond-header);
+    z-index: 200;
+}
+
+.lien-accessibilite:focus {
+    top: 10px;
+}
+
+:focus-visible {
+    outline: 3px solid var(--or);
+    outline-offset: 4px;
+}
+
+
+/* ============================= */
+/* VIDEO DE FOND */
+/* ============================= */
+
+.fond-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+    pointer-events: none;
+}
+
+.voile-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(23, 18, 29, 0.78);
+    z-index: -1;
+    pointer-events: none;
+}
+
+
+/* ============================= */
+/* HEADER ET NAVIGATION */
+/* ============================= */
+
+.entete {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 16px;
+    background: var(--fond-header);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.commandes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#sorcier,
+#theme {
+    padding: 10px 15px;
+    background: var(--violet);
+    color: var(--beige);
+    border: none;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+#sorcier:hover,
+#theme:hover {
+    background: var(--or);
+    color: var(--fond-header);
+}
+
+#sorcier {
+    display: block;
+}
+
+.menu {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu.ouverte {
+    display: flex;
+}
+
+.menu a {
+    padding: 10px;
+    transition: color 0.2s;
+}
+
+.menu a:hover,
+.menu a.active {
+    color: var(--or);
+}
+
+.menu a.active {
+    border-bottom: 2px solid var(--or);
+}
+
+
+/* ============================= */
+/* BANNIERE D'ACCUEIL */
+/* ============================= */
+
+.banniere {
+    position: relative;
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.banniere h1 {
+    font-size: clamp(32px, 6vw, 65px);
+}
+
+.banniere p {
+    font-size: clamp(16px, 3vw, 20px);
+}
+
+
+/* ============================= */
+/* BOUTONS */
+/* ============================= */
+
+.bouton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 45px;
+    padding: 12px 25px;
+    background: var(--violet);
+    color: var(--beige);
+    border-radius: 6px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.bouton:hover {
+    background: var(--or);
+    color: var(--fond-header);
+}
+
+
+/* ============================= */
+/* CARTES DE DECOUVERTE */
+/* ============================= */
+
+.decouverte {
+    position: relative;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.cartes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.carte {
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    background: var(--carte);
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+    transition: transform 0.2s;
+}
+
+.carte:hover {
+    transform: translateY(-4px);
+}
+
+.carte a {
+    display: inline-block;
+    align-self: center;
+    margin-top: auto;
+    padding: 12px 25px;
+    background: var(--violet);
+    color: var(--beige);
+    border-radius: 8px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.carte a:hover {
+    background: var(--or);
+    color: var(--fond-header);
+}
+
+.carte img {
+    width: 100%;
+    max-width: 250px;
+    margin: 10px auto;
+    border-radius: 8px;
+}
+
+
+/* ============================= */
+/* FAQ ET DETAILS */
+/* ============================= */
+
+details {
+    max-width: 800px;
+    margin: 15px auto;
+    padding: 15px;
+    background: var(--carte);
+    border-radius: 8px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+details p {
+    margin-top: 15px;
+}
+
+
+/* ============================= */
+/* SLIDER */
+/* ============================= */
+
+.slider {
+    max-width: 800px;
+    margin: auto;
+}
+
+.slider img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* ============================= */
+/* QUIZ */
+/* ============================= */
+
+.quiz ul {
+    list-style: none;
+}
+
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+
+.pied-page {
+    position: relative;
+    padding: 35px 20px 15px;
+    background: var(--fond-header);
+    color: var(--beige);
+}
+
+.footer-contenu {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.footer-presentation {
+    max-width: 450px;
+}
+
+.footer-reseaux {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-reseaux a:hover {
+    color: var(--or);
+}
+
+.copyright {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid var(--bordure);
+    text-align: center;
+    font-size: 14px;
+}
+
+
+/* ============================= */
+/* THEME CLAIR */
+/* ============================= */
+
+body.theme-clair {
+    --fond: #F2EBDD;
+    --fond-header: #E2D4BF;
+    --violet: #76518A;
+    --or: #76531B;
+    --beige: #2A2030;
+    --carte: rgba(255, 255, 255, 0.9);
+    --bordure: rgba(118, 83, 27, 0.4);
+}
+
+body.theme-clair .voile-video {
+    background: rgba(242, 235, 221, 0.88);
+}
+
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (min-width: 768px) {
+
+    #sorcier {
+        display: none;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 25px;
+        width: auto;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .entete {
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .logo img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .commandes {
+        gap: 6px;
+    }
+
+    #sorcier,
+    #theme {
+        padding: 9px;
+        font-size: 13px;
+    }
+
+    .footer-contenu {
+        flex-direction: column;
+    }
+
+    .banniere {
+        min-height: 65vh;
+    }
+
+}
+
+
+/* ============================= */
+/* REDUCTION DES ANIMATIONS */
+/* ============================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+
+}
+
+
+/* ============================= */
+/* NAVIGATION DES CATEGORIES */
+/* ============================= */
+
+.navigation-categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 20px;
+}
+
+.navigation-categories a {
+    padding: 10px 18px;
+    background: var(--violet);
+    color: var(--beige);
+    border-radius: 6px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.navigation-categories a:hover {
+    background: var(--or);
+    color: var(--fond-header);
+}
+
+
+/* ============================= */
+/* PRESENTATION DU QUIZ */
+/* ============================= */
+
+.quiz {
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 30px;
+    background: var(--carte);
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.quiz h2 {
+    margin-top: 0;
+}
+
+#progression,
+#score {
+    font-weight: bold;
+}
+
+
+/* ============================= */
+/* REPONSES DU QUIZ */
+/* ============================= */
+
+#reponses {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+#reponses button,
+#suivant,
+#recommencer {
+    min-height: 45px;
+    padding: 12px 20px;
+    background: var(--violet);
+    color: var(--beige);
+    border: none;
+    border-radius: 7px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+#reponses button:hover:not(:disabled),
+#suivant:hover,
+#recommencer:hover {
+    background: var(--or);
+    color: var(--fond-header);
+}
+
+#reponses button:disabled {
+    cursor: default;
+    opacity: 0.8;
+}
+
+
+/* ============================= */
+/* RESULTATS DES REPONSES */
+/* ============================= */
+
+#reponses button.bonne-reponse {
+    background: #286B43;
+    color: white;
+}
+
+#reponses button.mauvaise-reponse {
+    background: #963C3C;
+    color: white;
+}
+
+#resultat {
+    min-height: 30px;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+#suivant,
+#recommencer {
+    margin-top: 15px;
+}
+
+
+/* ============================= */
+/* RESULTAT FINAL */
+/* ============================= */
+
+#fin-quiz {
+    padding: 20px;
+}
+
+#resultat-final {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* ============================= */
+/* RESPONSIVE DU QUIZ */
+/* ============================= */
+
+@media (max-width: 600px) {
+
+    .quiz {
+        padding: 20px 15px;
+    }
+
+    #reponses {
+        grid-template-columns: 1fr;
+    }
+
+    .navigation-categories {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+}
+
+

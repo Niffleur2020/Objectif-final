@@ -1,0 +1,10 @@
+/* À vous de jouer ! */
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+/* 1. Aligner les boutons avec Flexbox et gap: 20px. */
+/* 2. Donner un style commun aux boutons. */
+/* 3. Reproduire les quatre styles du modèle. */
+/* 4. Ajouter un effet :hover. */
+/* 5. Ajouter une flèche au dernier bouton avec ::after. */

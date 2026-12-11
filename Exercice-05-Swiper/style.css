@@ -1,0 +1,1 @@
+body { font-family: Arial; margin: 30px; background: #f7f7f7; } h1 { text-align:center; } .swiper { max-width: 800px; --swiper-theme-color: #4B00EB; } .swiper-slide img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; }
